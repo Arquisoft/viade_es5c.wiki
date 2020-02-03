@@ -13,14 +13,14 @@ Cada uno actualiza la wiki dos semanas seguidas, en el orden mencionado anterior
 
 # Distribución de la investigación de cara al desarrollo del proyecto
 ## Frontend 
-Ines Andres Santos
-Marcos Matilla Gonzalez
-Iñaki Salgado Uralde
+* Ines Andres Santos
+* Marcos Matilla Gonzalez
+* Iñaki Salgado Uralde
 
 ## Backend
-Aitor LLanos Irazola
-Borja Rodriguez Lorenzo
-Bernardo Begega Calleja
+* Aitor LLanos Irazola
+* Borja Rodriguez Lorenzo
+* Bernardo Begega Calleja
 
 # Aclaraciones
 Se utilizarán las Issues de GitHub de cara a solventar los problemas que se vayan produciendo a medida que vaya avanzando la fase de desarrollo del proyecto.
